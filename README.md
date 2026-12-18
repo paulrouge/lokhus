@@ -82,7 +82,7 @@ Every response carries a strict Content Security Policy (scripts, styles and fon
 
 ## Deploy on Coolify
 
-The repo ships a `Dockerfile` (multi-stage, pinned `node:24.22.3-bookworm-slim` by digest, runs as the unprivileged `node` user) and a `docker-compose.yml`. Database migrations run automatically when the container starts.
+The repo ships a `Dockerfile` (multi-stage, pinned `node:24.24.0-bookworm-slim` by digest, runs as the unprivileged `node` user) and a `docker-compose.yml`. Database migrations run automatically when the container starts.
 
 1. In Coolify, create a new resource from this Git repository with the **Dockerfile** build pack (or **Docker Compose** with `docker-compose.yml`).
 2. **Ports Exposes:** `8787`. Leave **Ports Mappings** empty, so the app is reachable only through Coolify's proxy and never directly on the host. The container listens on `0.0.0.0:8787`, which is only reachable on the Docker network.
